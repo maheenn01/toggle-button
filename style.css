@@ -1,0 +1,20 @@
+button{
+    margin-top: 320px;
+    margin-left: 700px;
+    height: 60px;
+    width: 190px;
+    border: 2px solid black;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    border-radius: 50px;
+}
+
+.dark{
+    background-color: rgb(38, 33, 33);
+    color: aliceblue;
+}
+.light{
+    background-color: aliceblue;
+    color:rgb(38, 33, 33) ;
+}
